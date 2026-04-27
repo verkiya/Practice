@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# compiled javascript output
+*.js
+*.js.map
+
+# generated type declaration files
+*.d.ts
+*.d.ts.map
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment files
+.env
+.env.local
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+
+# vscode local workspace settings (optional)
+.vscode/

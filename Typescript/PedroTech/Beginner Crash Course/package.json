@@ -1,0 +1,15 @@
+{
+  "name": "beginner-crash-course",
+  "version": "1.0.0",
+  "description": "[Video -  Learn TypeScript in 50 Minutes - TypeScript Beginner Crash Course](https://www.youtube.com/watch?v=3mDny9XAgic)",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "typescript": "^6.0.3"
+  }
+}
